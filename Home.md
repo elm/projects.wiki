@@ -4,7 +4,7 @@
 | ------ | ----- | ---------- |
 | [evancz](https://github.com/evancz)  | evancz | Compilers, dev tools, type inference, static analysis, etc. |
 | [BrianHicks](https://github.com/BrianHicks) | brianhicks | benchmarking, blogging, and community |
-| [lukewestby](https://github.com/lukewestby) | luke | [in-browser repl](https://github.com/elm-lang/projects#in-browser-repl), core packages and runtime, community |
+| [lukewestby](https://github.com/lukewestby) | luke | [in-browser repl](https://github.com/elm-lang/projects#in-browser-repl), core packages and runtime, effect managers |
 
 ## Misc Project Ideas
 
