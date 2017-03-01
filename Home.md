@@ -1,10 +1,10 @@
 ## Volunteers / Mentors / Contacts
 
-| GitHub | Slack | Background |
+| GitHub | [Slack](http://elmlang.herokuapp.com) | Background |
 | ------ | ----- | ---------- |
 | [evancz](https://github.com/evancz)  | evancz | Compilers, dev tools, type inference, static analysis, etc. |
 | [BrianHicks](https://github.com/BrianHicks) | brianhicks | benchmarking, blogging, and community |
-
+| [lukewestby](https://github.com/lukewestby) | luke | repl, core packages and runtime |
 
 ## Misc Project Ideas
 
