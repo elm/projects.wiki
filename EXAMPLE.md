@@ -1,0 +1,1 @@
+The point here is just to suggest that people make separate pages for their idea. Link to it from the nice list in the root of the wiki!
