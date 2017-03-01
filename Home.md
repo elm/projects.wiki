@@ -3,6 +3,7 @@
 | GitHub | Slack | Background |
 | ------ | ----- | ---------- |
 | [evancz](https://github.com/evancz)  | evancz | Compilers, dev tools, type inference, static analysis, etc. |
+| [BrianHicks](https://github.com/BrianHicks) | brianhicks | benchmarking, blogging, and community |
 
 
 ## Misc Project Ideas
