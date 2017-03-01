@@ -1,3 +1,5 @@
 ## Volunteers / Mentors / Contacts
 
-  - @evancz - I know a lot about compilation and developer tools.
+| GitHub | Slack | Background |
+| ------ | ----- | ---------- |
+| [evancz](https://github.com/evancz)  | evancz | Compilers, dev tools, type inference, static analysis, etc. |
