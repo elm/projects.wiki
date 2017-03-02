@@ -6,7 +6,7 @@
 | [BrianHicks](https://github.com/BrianHicks) | brianhicks | benchmarking, blogging, and community |
 | [lukewestby](https://github.com/lukewestby) | luke | [in-browser repl](https://github.com/elm-lang/projects#in-browser-repl), core packages and runtime, effect managers and browser platform APIs |
 | [eeue56](https://github.com/eeue56) | eeue56 | Experimental, dev tools, core, community, build + package tools |
-| [w0rm](https://github.com/w0rm) | unsoundscapes | WebGL |
+| [w0rm](https://github.com/w0rm) | unsoundscapes | [WebGL](https://github.com/elm-community/webgl) |
 
 ## Misc Project Ideas
 
