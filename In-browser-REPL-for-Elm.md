@@ -1,6 +1,6 @@
 # In a nutshell
 
-Elm currently has no REPL support in the browser. In order to help people learning Elm, it would be great to be able use a REPL online. This project is intended for people interested in exploring user-friendly features, along with public-facing tooling.
+Elm’s REPL only works offline right now. It would be great to use the REPL in browsers, both for people learning Elm and for expert users exploring complex code. This project is intended for people interested in exploring user-friendly features, along with public-facing tooling.
 
 # Brief
 
