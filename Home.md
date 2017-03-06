@@ -6,6 +6,8 @@ I think it'd be best to let folks work on project ideas collaboratively. If you 
 
 
 
+<br>
+
 ## Volunteers / Mentors / Contacts
 
 | GitHub | [Slack](http://elmlang.herokuapp.com) | Background |
