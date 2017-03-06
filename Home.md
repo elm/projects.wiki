@@ -12,7 +12,7 @@ I think it'd be best to let folks work on project ideas collaboratively. If you 
 
 | GitHub | [Slack](http://elmlang.herokuapp.com) | Background |
 | ------ | ----- | ---------- |
-| [evancz](https://github.com/evancz)  | evancz | compilers, dev tools, type inference, static analysis, etc. |
+| [evancz](https://github.com/evancz)  | evancz | compilers, dev tools, type inference, static analysis |
 | [BrianHicks](https://github.com/BrianHicks) | brianhicks | benchmarking, blogging, and community |
 | [lukewestby](https://github.com/lukewestby) | luke | core packages and runtime |
 | [eeue56](https://github.com/eeue56) | eeue56 | dev tools, core, community, build + package tools |
