@@ -2,7 +2,8 @@
 
 I think it'd be best to let folks work on project ideas collaboratively. If you are a mentor that has a particular project in mind, add it here and see if anyone is interested.
 
-  - [In-browser REPL](https://github.com/elm-lang/projects/wiki/In-browser-REPL-for-Elm) - @lukewestby
+  - [Centralizing editor features](https://github.com/elm-lang/projects/wiki/Centralizing-Editor-Features) - @halohalospecial  and @mrundberget on slack
+  - [In-browser REPL](https://github.com/elm-lang/projects/wiki/In-browser-REPL-for-Elm) - @luke on slack
 
 
 
