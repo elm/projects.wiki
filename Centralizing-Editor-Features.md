@@ -1,5 +1,3 @@
-# Centralizing Editor Features
-
 A bunch of editors have Elm support:
 
   * [Atom](https://atom.io/packages/language-elm)
@@ -11,7 +9,7 @@ A bunch of editors have Elm support:
   * [Vim](https://github.com/lambdatoast/elm.vim)
   * [VS Code](https://github.com/sbrink/vscode-elm)
 
-They have many overlapping features, and in many cases, they are implemented independently. It would be great to create a binary that provided as many of these features as possible.
+They have many overlapping features, and in many cases, they are implemented independently. It would be great to create a binary that provided as many of these features as possible. That way editor authors have an easier life and we only need to get it right once.
 
 
 ## Past Efforts
