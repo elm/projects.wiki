@@ -21,6 +21,7 @@
     * colorful errors
 
   * **Refactoring**
+    * reliable rename
     * [lift to new let](https://raw.githubusercontent.com/halohalospecial/atom-elmjutsu/master/images/surround-with-let-in.gif)
     * [lift to existing let](https://raw.githubusercontent.com/halohalospecial/atom-elmjutsu/master/images/lift-to-let.gif)
     * [lift to top-level](https://raw.githubusercontent.com/halohalospecial/atom-elmjutsu/master/images/lift-to-top-level.gif)
