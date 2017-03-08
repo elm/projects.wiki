@@ -16,3 +16,41 @@ The authors of [elmjutsu](https://atom.io/packages/elmjutsu) and [elm-light](htt
   - [elmjutsu features](https://docs.google.com/spreadsheets/d/14uGbf6432uYtkusJ3xktWTjqHS3Wm11fCTb1yGbIj8Y)
 
 Talk to @halohalospecial and @mrundberget on [the #gsoc channel](https://elmlang.slack.com/messages/gsoc/) to learn more about this!
+
+
+
+## Editor Features
+
+## Editor Features
+
+  * 💡 🥋 - **Jump to definition**
+  * 💡 🥋 - **Show doc and type annotations**
+  * 💡 🥋 - **Context sensitive autocompletions**
+  * 💡 🥋 - **Find symbol**
+  * 💡 🥋 - **Quick import**
+  * 💡 🥋 - **Linting**
+  * 💡 🥋 - **Quickfixes**
+  * 💡 - **Doc search**
+  * 💡 - **Test support**
+  * 💡 - **Interactive Module diagram**
+  * 💡 - **Highlight exposeds**
+  * 💡 - **Expose/unexpose**
+  * 💡 - **Package doc preview**
+  * 💡 - **Package manager**
+  * 💡 - **Package dependency diagram**
+  * 🥋 - **lint on the fly**
+  * 🥋 - **diffs in lint messages**
+  * 🥋 - **show inferred type annotation**
+  * 🥋 - **Global Autocomplete / Auto import**
+  * 🥋 - **"Type-aware Autocomplete / insert inferred type**
+  * 🥋 - **Snippets**
+  * 🥋 - **Autocomplete case expression**
+  * 🥋 - **Insert default arguments**
+  * 🥋 - **Replace type with default value**
+  * 🥋 - **Define from type annotation**
+  * 🥋 - **Show types in tooltip**
+  * 🥋 - **Infer type of token / selected expression and expected type at cursor position**
+  * 🥋 - **Surround with let**
+  * 🥋 - **Lift to let**
+  * 🥋 - **Lift to top-level**
+  * 🥋 - **Reorder arguments**
