@@ -1,13 +1,4 @@
-A bunch of editors have Elm support:
-
-  * [Atom](https://atom.io/packages/language-elm)
-  * [Brackets](https://github.com/lepinay/elm-brackets)
-  * [Emacs](https://github.com/jcollard/elm-mode)
-  * [IntelliJ](https://github.com/durkiewicz/elm-plugin)
-  * [Light Table](https://github.com/rundis/elm-light)
-  * [Sublime Text](https://packagecontrol.io/packages/Elm%20Language%20Support)
-  * [Vim](https://github.com/lambdatoast/elm.vim)
-  * [VS Code](https://github.com/sbrink/vscode-elm)
+A bunch of editors have Elm support: [Atom](https://atom.io/packages/language-elm), [Brackets](https://github.com/lepinay/elm-brackets), [Emacs](https://github.com/jcollard/elm-mode), [IntelliJ](https://github.com/durkiewicz/elm-plugin), [Light Table](https://github.com/rundis/elm-light), [Sublime Text](https://packagecontrol.io/packages/Elm%20Language%20Support), [Vim](https://github.com/lambdatoast/elm.vim), and [VS Code](https://github.com/sbrink/vscode-elm).
 
 They have many overlapping features, and in many cases, they are implemented independently. It would be great to create a binary that provided as many of these features as possible. That way editor authors have an easier life and we only need to get it right once.
 
@@ -19,4 +10,9 @@ The [`elm-oracle`](https://github.com/ElmCast/elm-oracle) implements a core of f
 
 ## Advice
 
-Coordinate with @halohalospecial and @mrundberget on [the #gsoc channel](https://elmlang.slack.com/messages/gsoc/) to figure out what a modernized version of this might look like. They work on [elmjutsu](https://atom.io/packages/elmjutsu) and [elm-light](https://github.com/rundis/elm-light) respectively.
+The authors of [elmjutsu](https://atom.io/packages/elmjutsu) and [elm-light](https://github.com/rundis/elm-light) are working on some documents to figure out what features overlap and what it would look like to create a single binary to support those features:
+
+  - [elm-light features](https://gist.github.com/rundis/433d67aaf3f35eb74e66172db3e73c06)
+  - [elmjutsu features](https://docs.google.com/spreadsheets/d/14uGbf6432uYtkusJ3xktWTjqHS3Wm11fCTb1yGbIj8Y)
+
+Talk to @halohalospecial and @mrundberget on [the #gsoc channel](https://elmlang.slack.com/messages/gsoc/) to learn more about this!
