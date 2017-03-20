@@ -4,7 +4,7 @@ I think it'd be best to let folks work on project ideas collaboratively. If you 
 
   - [Centralizing editor features](https://github.com/elm-lang/projects/wiki/Centralizing-Editor-Features) - @halohalospecial  and @mrundberget on slack
   - [In-browser REPL](https://github.com/elm-lang/projects/wiki/In-browser-REPL-for-Elm) - @luke on slack
-
+  - [Benchmarking](https://github.com/brianhicks/elm-benchmark/issues) and optimizing core functionality and data structures - @brianhicks on Slack
 
 
 <br>
